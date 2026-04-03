@@ -1,0 +1,29 @@
+
+.chart-card {
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 20px;
+  position: relative; transition: border-color 0.2s;
+}
+.chart-card:hover { border-color: var(--border2); }
+
+.chart-title {
+  font-family: var(--sans); font-weight: 600; font-size: 13px;
+  color: var(--text); margin-bottom: 4px;
+}
+.chart-type-badge {
+  font-family: var(--mono); font-size: 10px; color: var(--text3);
+  text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 14px;
+}
+.chart-error {
+  display: flex; align-items: center; justify-content: center; min-height: 160px;
+}
+.chart-error p { color: var(--text3); font-size: 13px; }
+
+.chart-tooltip {
+  background: var(--bg3); border: 1px solid var(--border2);
+  border-radius: 8px; padding: 10px 14px; font-size: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+.tt-label { color: var(--text2); margin-bottom: 6px; font-family: var(--mono); font-size: 11px; }
+.tt-row { display: flex; gap: 8px; align-items: center; margin-top: 3px; }
+.tt-val { color: var(--text); font-family: var(--mono); margin-left: auto; }
